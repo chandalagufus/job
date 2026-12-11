@@ -1,5 +1,6 @@
 board_id,platform,company,url,fail_count,fail_reason,last_checked
 ashby:aviator,ashby,Aviator,https://jobs.ashbyhq.com/aviator,4,HTTP 404,2026-12-03T15:06:57.156990+00:00
+ashby:axiom,ashby,Axiom,https://jobs.ashbyhq.com/axiom,6,HTTP 404,2026-12-11T18:08:57.109300+00:00
 ashby:cedar,ashby,Cedar,https://jobs.ashbyhq.com/cedar,1,HTTP 404,2026-11-19T20:34:22.978989+00:00
 ashby:cloudtrucks,ashby,CloudTrucks,https://jobs.ashbyhq.com/cloudtrucks,2,HTTP 404,2026-11-11T18:22:22.923815+00:00
 ashby:contextual,ashby,Contextual AI,https://jobs.ashbyhq.com/contextual,4,HTTP 404,2026-12-03T15:06:56.990006+00:00
@@ -48,13 +49,13 @@ greenhouse:carecom,greenhouse,Care.com,https://boards.greenhouse.io/carecom,4,HT
 greenhouse:cdpjobs,greenhouse,Coinbase Developer Platform,https://boards.greenhouse.io/cdpjobs,3,HTTP 404,2026-12-03T15:00:17.610753+00:00
 greenhouse:creditkarma,greenhouse,Credit Karma,https://boards.greenhouse.io/creditkarma,12,HTTP 404,2026-12-03T15:04:48.161456+00:00
 greenhouse:cybereason,greenhouse,Cybereason,https://boards.greenhouse.io/cybereason,2,HTTP 404,2026-11-13T16:29:34.693400+00:00
-greenhouse:deepmind,greenhouse,DeepMind,https://boards.greenhouse.io/deepmind,3,HTTP 404,2026-11-11T17:51:33.749979+00:00
+greenhouse:deepmind,greenhouse,DeepMind,https://boards.greenhouse.io/deepmind,4,HTTP 404,2026-12-11T18:01:26.217486+00:00
 greenhouse:embroker,greenhouse,Embroker,https://boards.greenhouse.io/embroker,12,HTTP 404,2026-11-11T18:11:08.295603+00:00
 greenhouse:factorial,greenhouse,Factorial,https://job-boards.greenhouse.io/factorial,3,HTTP 404,2026-12-03T15:07:55.396327+00:00
 greenhouse:forumone,greenhouse,Forum One,https://boards.greenhouse.io/forumone,4,HTTP 404,2026-11-12T18:25:42.837804+00:00
 greenhouse:galileofinancialtechnologies,greenhouse,galileofinancialtechnologies,https://boards.greenhouse.io/galileofinancialtechnologies,4,HTTP 404,2026-12-03T15:01:43.153465+00:00
 greenhouse:genies,greenhouse,genies,https://boards.greenhouse.io/genies,3,HTTP 404,2026-12-03T15:01:43.202624+00:00
-greenhouse:glossgenius,greenhouse,glossgenius,https://boards.greenhouse.io/glossgenius,3,HTTP 404,2026-11-11T17:52:39.190469+00:00
+greenhouse:glossgenius,greenhouse,glossgenius,https://boards.greenhouse.io/glossgenius,4,HTTP 404,2026-12-11T18:02:30.136351+00:00
 greenhouse:grammarly,greenhouse,Grammarly,https://boards.greenhouse.io/grammarly,3,HTTP 404,2026-12-03T15:00:19.954151+00:00
 greenhouse:hightouch,greenhouse,Hightouch,https://job-boards.greenhouse.io/hightouch,3,HTTP 404,2026-12-03T15:07:55.650317+00:00
 greenhouse:hubspot,greenhouse,HubSpot,https://boards.greenhouse.io/hubspot,12,HTTP 404,2026-11-11T18:11:19.495408+00:00
@@ -62,13 +63,13 @@ greenhouse:insightly,greenhouse,Insightly,https://boards.greenhouse.io/insightly
 greenhouse:loop,greenhouse,Loop,https://boards.greenhouse.io/loop,4,HTTP 404,2026-12-03T15:07:11.309934+00:00
 greenhouse:magicleap,greenhouse,Magic Leap,https://boards.greenhouse.io/magicleap,3,HTTP 404,2026-11-11T18:11:19.662278+00:00
 greenhouse:marqeta,greenhouse,Marqeta,https://boards.greenhouse.io/marqeta,3,HTTP 404,2026-11-11T18:11:19.710856+00:00
-greenhouse:matx,greenhouse,matx,https://boards.greenhouse.io/matx,3,HTTP 404,2026-11-11T17:52:39.447083+00:00
+greenhouse:matx,greenhouse,matx,https://boards.greenhouse.io/matx,4,HTTP 404,2026-12-11T18:02:30.348203+00:00
 greenhouse:mindsdb,greenhouse,MindsDB,https://boards.greenhouse.io/mindsdb,12,HTTP 404,2026-11-11T18:11:19.722339+00:00
 greenhouse:modernizingmedicineinc,greenhouse,modernizingmedicineinc,https://boards.greenhouse.io/modernizingmedicineinc,3,HTTP 404,2026-12-03T15:02:02.045226+00:00
 greenhouse:mutiny,greenhouse,Mutiny,https://boards.greenhouse.io/mutiny,8,HTTP 404,2026-12-03T15:05:04.810137+00:00
 greenhouse:opendoor,greenhouse,Opendoor,https://boards.greenhouse.io/opendoor,4,HTTP 404,2026-12-03T15:05:13.770305+00:00
 greenhouse:panoramaed,greenhouse,Panorama Education,https://boards.greenhouse.io/panoramaed,3,HTTP 404,2026-12-03T15:05:13.897541+00:00
-greenhouse:pantherlabs,greenhouse,Panther Labs,https://boards.greenhouse.io/pantherlabs,8,HTTP 404,2026-11-11T17:52:06.223238+00:00
+greenhouse:pantherlabs,greenhouse,Panther Labs,https://boards.greenhouse.io/pantherlabs,9,HTTP 404,2026-12-11T18:01:52.360117+00:00
 greenhouse:paradigm,greenhouse,Paradigm,https://boards.greenhouse.io/paradigm,2,HTTP 404,2026-11-13T23:36:29.315383+00:00
 greenhouse:parloa,greenhouse,Parloa,https://boards.greenhouse.io/parloa,2,HTTP 404,2026-12-06T21:52:26.474355+00:00
 greenhouse:postman,greenhouse,Postman,https://boards.greenhouse.io/postman,3,HTTP 404,2026-12-03T15:05:14.148865+00:00
@@ -102,7 +103,7 @@ greenhouse:veza,greenhouse,Veza Technologies,https://boards.greenhouse.io/veza,4
 greenhouse:visiersolutionsinc,greenhouse,visiersolutionsinc,https://boards.greenhouse.io/visiersolutionsinc,5,HTTP 404,2026-11-20T21:47:38.334065+00:00
 greenhouse:wayve,greenhouse,Wayve,https://job-boards.greenhouse.io/wayve,3,HTTP 404,2026-12-03T15:07:55.465256+00:00
 greenhouse:zymergen,greenhouse,Zymergen,https://boards.greenhouse.io/zymergen,9,HTTP 404,2026-12-03T15:05:45.821756+00:00
-lever:Rarible,lever,Rarible,https://jobs.lever.co/Rarible,12,HTTP 404,2026-11-11T17:53:12.119910+00:00
+lever:Rarible,lever,Rarible,https://jobs.lever.co/Rarible,13,HTTP 404,2026-12-11T18:03:11.829885+00:00
 lever:beta,lever,Beta,https://jobs.lever.co/beta,12,HTTP 404,2026-11-11T18:24:30.640954+00:00
 lever:clarity-ai,lever,Clarity AI,https://jobs.lever.co/clarity-ai,3,HTTP 404,2026-12-03T15:07:55.385073+00:00
 lever:forto,lever,Forto,https://jobs.lever.co/forto,3,HTTP 404,2026-12-03T15:07:58.669800+00:00
