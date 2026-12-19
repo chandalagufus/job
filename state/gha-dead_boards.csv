@@ -1,7 +1,7 @@
 board_id,platform,company,url,fail_count,fail_reason,last_checked
 ashby:aviator,ashby,Aviator,https://jobs.ashbyhq.com/aviator,4,HTTP 404,2026-12-03T15:06:57.156990+00:00
 ashby:axiom,ashby,Axiom,https://jobs.ashbyhq.com/axiom,6,HTTP 404,2026-12-11T18:08:57.109300+00:00
-ashby:cedar,ashby,Cedar,https://jobs.ashbyhq.com/cedar,1,HTTP 404,2026-11-19T20:34:22.978989+00:00
+ashby:cedar,ashby,Cedar,https://jobs.ashbyhq.com/cedar,2,HTTP 404,2026-12-19T21:18:12.645021+00:00
 ashby:cloudtrucks,ashby,CloudTrucks,https://jobs.ashbyhq.com/cloudtrucks,3,HTTP 404,2026-12-12T09:32:59.915478+00:00
 ashby:contextual,ashby,Contextual AI,https://jobs.ashbyhq.com/contextual,4,HTTP 404,2026-12-03T15:06:56.990006+00:00
 ashby:continue,ashby,Continue,https://jobs.ashbyhq.com/continue,4,HTTP 404,2026-12-03T15:06:57.148390+00:00
