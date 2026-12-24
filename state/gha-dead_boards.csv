@@ -6,8 +6,9 @@ ashby:cloudtrucks,ashby,CloudTrucks,https://jobs.ashbyhq.com/cloudtrucks,3,HTTP 
 ashby:contextual,ashby,Contextual AI,https://jobs.ashbyhq.com/contextual,4,HTTP 404,2026-12-03T15:06:56.990006+00:00
 ashby:continue,ashby,Continue,https://jobs.ashbyhq.com/continue,4,HTTP 404,2026-12-03T15:06:57.148390+00:00
 ashby:cursor,ashby,Cursor,https://jobs.ashbyhq.com/cursor,1,HTTP 404,2026-12-01T10:51:43.879528+00:00
-ashby:genmo,ashby,Genmo,https://jobs.ashbyhq.com/genmo,1,HTTP 404,2026-11-24T17:40:18.906640+00:00
+ashby:genmo,ashby,Genmo,https://jobs.ashbyhq.com/genmo,2,HTTP 404,2026-12-24T20:07:45.062775+00:00
 ashby:gradient,ashby,Gradient,https://jobs.ashbyhq.com/gradient,1,HTTP 404,2026-12-05T13:19:48.466663+00:00
+ashby:graphite,ashby,Graphite,https://jobs.ashbyhq.com/graphite,6,HTTP 404,2026-12-24T20:07:49.496100+00:00
 ashby:laminar,ashby,Laminar,https://jobs.ashbyhq.com/laminar,3,HTTP 404,2026-12-03T15:00:16.677217+00:00
 ashby:leapsome,ashby,Leapsome,https://jobs.ashbyhq.com/leapsome,3,HTTP 404,2026-12-03T15:06:46.119273+00:00
 ashby:lime,ashby,Lime,https://jobs.ashbyhq.com/lime,3,HTTP 404,2026-12-03T15:06:46.149901+00:00
@@ -90,7 +91,7 @@ greenhouse:swishanalytics,greenhouse,Swish Analytics,https://boards.greenhouse.i
 greenhouse:teads,greenhouse,Teads,https://boards.greenhouse.io/teads,3,HTTP 404,2026-12-03T15:05:27.689050+00:00
 greenhouse:tekion,greenhouse,Tekion,https://boards.greenhouse.io/tekion,4,HTTP 404,2026-12-03T15:05:27.704488+00:00
 greenhouse:temporal,greenhouse,Temporal,https://boards.greenhouse.io/temporal,10,HTTP 404,2026-12-03T15:01:02.217223+00:00
-greenhouse:thoughtworks,greenhouse,ThoughtWorks,https://boards.greenhouse.io/thoughtworks,1,HTTP 404,2026-11-24T17:38:50.101880+00:00
+greenhouse:thoughtworks,greenhouse,ThoughtWorks,https://boards.greenhouse.io/thoughtworks,2,HTTP 404,2026-12-24T20:00:18.242309+00:00
 greenhouse:thumbtack,greenhouse,Thumbtack,https://boards.greenhouse.io/thumbtack,3,HTTP 404,2026-12-03T15:01:02.399978+00:00
 greenhouse:touchbistro,greenhouse,TouchBistro,https://boards.greenhouse.io/touchbistro,7,HTTP 404,2026-12-15T05:03:44.649995+00:00
 greenhouse:transcarent,greenhouse,Transcarent,https://boards.greenhouse.io/transcarent,4,HTTP 404,2026-12-03T15:05:27.910449+00:00
