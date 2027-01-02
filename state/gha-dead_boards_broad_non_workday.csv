@@ -1,5 +1,5 @@
 board_id,platform,company,url,fail_count,fail_reason,last_checked
-greenhouse:143studiosinc,greenhouse,143studiosinc,https://boards.greenhouse.io/143studiosinc,2,HTTP 404,2026-11-28T17:48:03.865733+00:00
+greenhouse:143studiosinc,greenhouse,143studiosinc,https://boards.greenhouse.io/143studiosinc,3,HTTP 404,2027-01-02T00:07:27.936464+00:00
 greenhouse:1910genetics,greenhouse,1910genetics,https://boards.greenhouse.io/1910genetics,3,HTTP 404,2026-12-19T15:10:18.161541+00:00
 greenhouse:1uphealth,greenhouse,1uphealth,https://boards.greenhouse.io/1uphealth,6,HTTP 404,2026-12-26T01:44:06.448954+00:00
 greenhouse:60decibelsinc,greenhouse,60decibelsinc,https://boards.greenhouse.io/60decibelsinc,9,HTTP 404,2026-12-19T15:10:18.593724+00:00
@@ -13,7 +13,9 @@ greenhouse:accrue,greenhouse,accrue,https://boards.greenhouse.io/accrue,2,HTTP 4
 greenhouse:acrisureinnovation,greenhouse,acrisureinnovation,https://boards.greenhouse.io/acrisureinnovation,8,HTTP 404,2026-12-19T15:10:20.110294+00:00
 greenhouse:actpowerservices,greenhouse,actpowerservices,https://boards.greenhouse.io/actpowerservices,3,HTTP 404,2026-12-08T23:45:58.153572+00:00
 greenhouse:adaptivewater,greenhouse,adaptivewater,https://boards.greenhouse.io/adaptivewater,4,HTTP 404,2026-12-08T23:45:58.679260+00:00
+greenhouse:adelphigraduatecareers,greenhouse,adelphigraduatecareers,https://boards.greenhouse.io/adelphigraduatecareers,9,HTTP 404,2027-01-02T00:07:31.865256+00:00
 greenhouse:affinity,greenhouse,affinity,https://boards.greenhouse.io/affinity,8,HTTP 404,2026-12-08T23:45:59.528229+00:00
+greenhouse:affirmedrxpbc,greenhouse,affirmedrxpbc,https://boards.greenhouse.io/affirmedrxpbc,1,HTTP 404,2027-01-02T00:07:33.058311+00:00
 greenhouse:airia,greenhouse,airia,https://boards.greenhouse.io/airia,1,HTTP 404,2026-12-26T01:44:11.305936+00:00
 greenhouse:aiserajobs,greenhouse,aiserajobs,https://boards.greenhouse.io/aiserajobs,3,HTTP 404,2026-12-08T23:46:01.100935+00:00
 greenhouse:aisquared,greenhouse,aisquared,https://boards.greenhouse.io/aisquared,2,HTTP 404,2026-12-26T01:44:11.770329+00:00
@@ -23,7 +25,7 @@ greenhouse:allencontrolsystems,greenhouse,allencontrolsystems,https://boards.gre
 greenhouse:alma31,greenhouse,alma31,https://boards.greenhouse.io/alma31,1,HTTP 404,2026-12-08T23:46:03.187722+00:00
 greenhouse:alphaalternatives,greenhouse,alphaalternatives,https://boards.greenhouse.io/alphaalternatives,2,HTTP 404,2026-12-19T15:10:23.708483+00:00
 greenhouse:alpineinternships,greenhouse,alpineinternships,https://boards.greenhouse.io/alpineinternships,8,HTTP 404,2026-12-26T01:44:13.545241+00:00
-greenhouse:alpineinvestors,greenhouse,alpineinvestors,https://boards.greenhouse.io/alpineinvestors,6,HTTP 404,2026-11-28T17:48:09.408758+00:00
+greenhouse:alpineinvestors,greenhouse,alpineinvestors,https://boards.greenhouse.io/alpineinvestors,7,HTTP 404,2027-01-02T00:07:37.028434+00:00
 greenhouse:alt,greenhouse,alt,https://boards.greenhouse.io/alt,4,HTTP 404,2026-12-08T23:46:03.862642+00:00
 greenhouse:altium,greenhouse,altium,https://boards.greenhouse.io/altium,9,HTTP 404,2026-12-19T15:10:24.215468+00:00
 greenhouse:ambiententerprises,greenhouse,ambiententerprises,https://boards.greenhouse.io/ambiententerprises,6,HTTP 404,2026-12-26T01:44:14.182677+00:00
@@ -32,7 +34,8 @@ greenhouse:amenitiz,greenhouse,amenitiz,https://boards.greenhouse.io/amenitiz,4,
 greenhouse:amount,greenhouse,amount,https://boards.greenhouse.io/amount,2,HTTP 404,2026-12-26T01:44:14.574733+00:00
 greenhouse:anchanto,greenhouse,anchanto,https://boards.greenhouse.io/anchanto,3,HTTP 404,2026-12-19T15:10:25.068295+00:00
 greenhouse:aninebing,greenhouse,aninebing,https://boards.greenhouse.io/aninebing,2,HTTP 404,2026-12-26T01:44:16.213792+00:00
-greenhouse:aperaaiinc,greenhouse,aperaaiinc,https://boards.greenhouse.io/aperaaiinc,1,HTTP 404,2026-11-28T17:48:11.072291+00:00
+greenhouse:apartmenttherapymedia,greenhouse,apartmenttherapymedia,https://boards.greenhouse.io/apartmenttherapymedia,1,HTTP 404,2027-01-02T00:07:39.819061+00:00
+greenhouse:aperaaiinc,greenhouse,aperaaiinc,https://boards.greenhouse.io/aperaaiinc,2,HTTP 404,2027-01-02T00:07:39.729826+00:00
 greenhouse:apogeetherapeutics,greenhouse,apogeetherapeutics,https://boards.greenhouse.io/apogeetherapeutics,9,HTTP 404,2026-12-19T15:10:25.865103+00:00
 greenhouse:apolloio,greenhouse,apolloio,https://boards.greenhouse.io/apolloio,1,HTTP 404,2026-12-08T23:46:06.502510+00:00
 greenhouse:arcadiacareers,greenhouse,arcadiacareers,https://boards.greenhouse.io/arcadiacareers,4,HTTP 404,2026-12-09T11:57:48.808857+00:00
